@@ -1,0 +1,17 @@
+/* Velvele v2 alt bilgi (eski şablonlu sayfalar) */
+.altbilgi{--gece:#0D0F2E;--sinyal:#FFC531;--cizgi-k:rgba(255,255,255,.16);--serif:'Instrument Serif',Georgia,serif;--body:'Inter Tight',system-ui,sans-serif;font-family:var(--body);line-height:1.6}
+.altbilgi .ic{max-width:1360px;margin:0 auto;padding-inline:clamp(20px,4vw,56px)}
+.altbilgi h4{margin:0}.altbilgi p{margin:0}
+
+.altbilgi{background:var(--gece);color:#fff;padding:96px 0 40px}
+.altbilgi .ust-kat{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:40px}
+.altbilgi img.logo{height:58px;width:auto}
+.altbilgi .slogan{font:400 24px/1.2 var(--serif);font-style:italic;margin-top:22px;max-width:300px;opacity:.92}
+.altbilgi h4{font:600 12px/1.3 var(--body);letter-spacing:.18em;text-transform:uppercase;opacity:.55;margin-bottom:16px}
+.altbilgi ul{list-style:none;margin:0;padding:0;display:grid;gap:9px;font-size:15.5px}
+.altbilgi a{text-decoration:none;opacity:.86}.altbilgi a:hover{opacity:1;box-shadow:inset 0 -1px 0 var(--sinyal)}
+.altbilgi address{font-style:normal;font-size:15.5px;line-height:1.7;opacity:.86;margin-top:22px}
+.altbilgi .alt-kat{margin-top:80px;padding-top:24px;border-top:1px solid var(--cizgi-k);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13.5px;opacity:.7}
+@media (max-width:900px){.altbilgi .ust-kat{grid-template-columns:1fr 1fr}.altbilgi .ust-kat>div:first-child{grid-column:1/-1}}
+
+footer.altbilgi{display:block!important;margin-top:0!important;border-top:0!important;font-size:inherit;color:#fff}

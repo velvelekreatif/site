@@ -1,9 +1,9 @@
-/* Velvele iç sayfalar — ana sayfayla aynı dil: kobalt bant, sinyal sarısı, Bricolage + Instrument */
+/* Velvele iç sayfalar — ana sayfayla aynı dil: kobalt bant, sinyal sarısı, Bricolage + Instrument Serif + Inter Tight Serif + Inter Tight Serif + Inter Tight Serif + Inter Tight */
 :root{
   --bg:#F5F6FB; --surface:#FFFFFF; --sunk:#ECEEF6; --fg:#0D0F2E; --muted:#585C7C; --line:#D8DBE9;
   --kobalt:#2331D4; --kobalt-ink:#1B27B0; --on-kobalt:#FFFFFF; --sinyal:#FFC531; --on-sinyal:#16130A;
   --display:'Bricolage Grotesque','Arial Black',system-ui,sans-serif;
-  --body:'Instrument Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --body:'Inter Tight',system-ui,-apple-system,'Segoe UI',sans-serif;
   --serif:'Instrument Serif',Georgia,'Times New Roman',serif;
 }
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
@@ -44,7 +44,7 @@ p{margin:0}
 .kahraman{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding-block:36px 96px;position:relative;z-index:1}
 @media (max-width:900px){.kahraman{grid-template-columns:1fr;padding-block:24px 64px;gap:36px}}
 .kahraman h1{font-size:clamp(42px,8.4vw,96px);line-height:.9;font-weight:800;margin-top:18px}
-.kahraman h1 em{font-style:normal;color:var(--sinyal);display:inline-block;transform:rotate(-3deg);transform-origin:left bottom}
+.kahraman h1 em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.01em;color:inherit}
 .kahraman .ozet{font-size:clamp(18px,2vw,21px);max-width:40ch;opacity:.93;margin-top:24px}
 .kahraman .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 .deste{position:relative;height:clamp(360px,42vw,520px);min-width:0}
@@ -137,7 +137,7 @@ details p{color:var(--muted);margin-top:12px;max-width:68ch}
 .cagri .ic{display:grid;grid-template-columns:minmax(0,1.2fr) auto;gap:32px;align-items:end;padding-block:88px}
 @media (max-width:900px){.cagri .ic{grid-template-columns:1fr;padding-block:64px}}
 .cagri h2{font-size:clamp(40px,6vw,78px);line-height:.92;font-weight:800}
-.cagri h2 em{font-style:normal;color:var(--sinyal)}
+.cagri h2 em{font-family:var(--serif);font-style:italic;font-weight:400;color:inherit}
 .cagri p{margin-top:18px;font-size:18px;opacity:.92;max-width:46ch}
 .cagri .cta{display:flex;flex-wrap:wrap;gap:12px}
 
