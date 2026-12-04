@@ -62,7 +62,7 @@
       'VELVELE · YENİ TEKLİF TALEBİ',
       'İhtiyaç: ' + S.ihtiyac.join(', '),
       'İşletme: ' + v('t-isletme') + (S.sektor ? ' (' + S.sektor + ')' : ''),
-      'Yer: ' + (v('t-yer') || '-'), 'Instagram: ' + (v('t-ig') || '-'),
+      'Yer: ' + (v('t-yer') || '-'), 'Web / hesap: ' + (v('t-ig') || '-'),
       'Başlangıç: ' + (S.zaman || '-') + ' · Kapsam: ' + (S.butce || '-'),
       'Not: ' + (v('t-not') || '-'),
       'İletişim: ' + v('t-ad') + ' · ' + v('t-tel') + ' · ' + v('t-eposta')
@@ -77,7 +77,7 @@
     // Standart form gönderimi: tarayıcı FormSubmit'e gider, e-posta bize düşer, ziyaretçi teşekkür sayfasına döner.
     const alanlar = { _subject: 'Velvele · Teklif talebi: ' + v('t-isletme'), _template: 'table', _captcha: 'false',
       _next: location.origin + '/tesekkurler/?ad=' + encodeURIComponent(v('t-ad').split(' ')[0]), _replyto: v('t-eposta'), _honey: '',
-      'İhtiyaç': S.ihtiyac.join(', '), 'İşletme': v('t-isletme'), 'Sektör': S.sektor || '-', 'Yer': v('t-yer') || '-', 'Instagram': v('t-ig') || '-',
+      'İhtiyaç': S.ihtiyac.join(', '), 'İşletme': v('t-isletme'), 'Sektör': S.sektor || '-', 'Yer': v('t-yer') || '-', 'Web / hesap': v('t-ig') || '-',
       'Ne zaman': S.zaman || '-', 'Kapsam': S.butce || '-', 'Not': v('t-not') || '-', 'Ad': v('t-ad'), 'Telefon': v('t-tel'), 'E-posta': v('t-eposta'),
       'Sayfa': location.pathname };
     const gf = document.createElement('form'); gf.method = 'POST'; gf.action = 'https://formsubmit.co/' + EPOSTA; gf.hidden = true;
